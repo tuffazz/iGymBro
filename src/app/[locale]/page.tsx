@@ -91,7 +91,7 @@ export default async function HomePage({params}: Props) {
   const iphoneScreenSrcs = [
     `${BASE}/screenshots/iphone/01_Dashboard.png`,
     `${BASE}/screenshots/iphone/05_Active_Workout.png`,
-    `${BASE}/screenshots/iphone/09_Progress.png`,
+    `${BASE}/screenshots/iphone/04_Progress.png`,
   ];
 
   const iphoneScreens = Array.from({length: 3}, (_, i) => ({
