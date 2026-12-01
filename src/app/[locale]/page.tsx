@@ -7,7 +7,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 import IPhoneMockup from "@/components/IPhoneMockup";
 import WatchMockup from "@/components/WatchMockup";
 
-const APP_STORE_URL = "https://apps.apple.com/app/igymbroapp";
+const APP_STORE_URL = "https://apps.apple.com/bg/app/igymbro/id6837013664";
 
 const featureIcons = [
   <svg key="0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">

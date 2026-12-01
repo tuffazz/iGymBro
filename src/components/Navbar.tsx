@@ -5,7 +5,7 @@ import {useTranslations} from "next-intl";
 import {Link} from "@/i18n/navigation";
 import LanguageSwitcher from "./LanguageSwitcher";
 
-const APP_STORE_URL = "https://apps.apple.com/app/igymbroapp";
+const APP_STORE_URL = "https://apps.apple.com/bg/app/igymbro/id6837013664";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
