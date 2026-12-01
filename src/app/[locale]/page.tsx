@@ -89,9 +89,9 @@ export default async function HomePage({params}: Props) {
   }));
 
   const iphoneScreenSrcs = [
-    `${BASE}/screenshots/iphone/01_Dashboard.png`,
-    `${BASE}/screenshots/iphone/05_Active_Workout.png`,
-    `${BASE}/screenshots/iphone/04_Progress.png`,
+    `${BASE}/screenshots/iphone/01_Dashboard.png?v=1`,
+    `${BASE}/screenshots/iphone/05_Active_Workout.png?v=1`,
+    `${BASE}/screenshots/iphone/04_Progress.png?v=1`,
   ];
 
   const iphoneScreens = Array.from({length: 3}, (_, i) => ({
@@ -102,9 +102,9 @@ export default async function HomePage({params}: Props) {
   }));
 
   const watchScreenSrcs = [
-    `${BASE}/screenshots/watch/01_Watch_Workout_List.png`,
-    `${BASE}/screenshots/watch/02_Watch_Active_Workout.png`,
-    `${BASE}/screenshots/watch/03_Watch_Rest_Timer.png`,
+    `${BASE}/screenshots/watch/01_Watch_Workout_List.png?v=1`,
+    `${BASE}/screenshots/watch/02_Watch_Active_Workout.png?v=1`,
+    `${BASE}/screenshots/watch/03_Watch_Rest_Timer.png?v=1`,
   ];
 
   const watchScreens = Array.from({length: 3}, (_, i) => ({
@@ -206,10 +206,10 @@ export default async function HomePage({params}: Props) {
                   style={{background: "rgba(0,122,255,0.2)"}}
                 />
                 <div className="transform translate-y-4 sm:translate-y-6">
-                  <WatchMockup src={`${BASE}/screenshots/watch/02_Watch_Active_Workout.png`} alt="Apple Watch active workout screen" />
+                  <WatchMockup src={`${BASE}/screenshots/watch/02_Watch_Active_Workout.png?v=1`} alt="Apple Watch active workout screen" />
                 </div>
                 <div>
-                  <IPhoneMockup src={`${BASE}/screenshots/iphone/01_Dashboard.png`} alt="iGymBro Dashboard" />
+                  <IPhoneMockup src={`${BASE}/screenshots/iphone/01_Dashboard.png?v=1`} alt="iGymBro Dashboard" />
                 </div>
               </div>
             </AnimatedSection>
